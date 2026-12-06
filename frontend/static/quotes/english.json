@@ -39360,7 +39360,7 @@
     },
     {
       "text": "We then attempted to cut power to the nearest fluorescent light fixture, a standard troffer. However, we were unable to isolate the power source and the conduit remained live despite the absence of any visible external power supply. The source of electrical current remains unknown at this time.",
-      "source": "Kane Parsons' Backrooms, Lighting and Tile Survey",
+      "source": "Kane Parsons' Backrooms | Lighting and Tile Survey",
       "id": 7773,
       "length": 295
     },
@@ -39555,6 +39555,24 @@
       "source": "Dolly Parton", 
       "id": 7804,
       "length": 195
+    },
+    {
+      "text": "I had a home once. A manor overlooking the sea. Upon the world, this was a vestige. Calling forward onto strangled ears. But when the skies turned dark, the house was taken by the sea. A pillar truncated. Cast down to the seabed with all the other forgotten things. But I remember. Fleeting shells sinking ever slowly. Folding downwards, into themselves. Forever tearing along the seams of the sky. Until nothing remains except the eternal ghost. And you ask yourself: \"Could there ever be anything greater than this?\"",
+      "source": "Kane Parsons' Backrooms | I Remember", 
+      "id": 7805,
+      "length": 520
+    },
+    {
+      "text": "Subject is male. Um, somewhere between 18 and 21 years old. I estimate that the time of death was around five days ago, but due to the severe tissue damage, it's... it's hard to say for sure. Cause of death was likely malnutrition. I was able to recover most of the digestive tract. So... here's where things start to deviate from what we would consider to be natural. The decomposition process appears to have been... stunted somehow. It's like... it's like portions of the body stopped decaying and were sustained. Other areas, however, were completely overtaken by culture. So, uh, I took, uh, samples of some material. Here. At first, I- I thought it was an aggregated collection of Pseudomonas fluorescens, but, uh, it seems to be closer to a mutated strain of simple hay bacillus. Which... it should be completely benign, but... well, really, I don't know what to make of this. Mr. Beck, may I ask where this subject came from?",
+      "source": "Kane Parsons' Backrooms | Autopsy Report", 
+      "id": 7806,
+      "length": 933
+      },
+    {
+      "text": "Certainly! If at first you don't succeed, keep on suckin' till you do succeed!",
+      "source": "Curly Howard, Movie Maniacs", 
+      "id": 7807,
+      "length": 78
     }
   ]
 }
